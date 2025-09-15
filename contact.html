@@ -2,84 +2,82 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Contact • Gaurav Sinha</title>
 
-  <!-- Bootstrap -->
+  <!-- Bootstrap (safe to add; doesn't change your copy) -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <!-- Your page CSS (make sure this file exists) -->
-  <link rel="stylesheet" href="css/style3.css">
+  <!-- Your styles (adjust path if your css lives in /css/) -->
+  <link rel="stylesheet" href="./vars.css" />
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- Minimal fixes (kept tiny & non-destructive) -->
+  <style>
+    /* keep your layout from Figma, but don't erase Bootstrap defaults */
+    * { box-sizing: border-box; }
+    /* make the header menu clickable and above any hero layers */
+    .frame-4 { position: relative; z-index: 1001; }
+    /* make the menu items look like your original text but be real links */
+    .frame-4 a { color: inherit; text-decoration: none; display: inline-block; }
+    /* if a big absolute element is overlapping, let clicks reach links */
+    .rectangle, .text-on-a-path { pointer-events: none; }
+  </style>
 </head>
-<body class="d-flex flex-column min-vh-100">
-
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
-      <a class="navbar-brand fw-semibold" href="index.html">Gaurav Sinha</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
-        </ul>
-      </div>
+<body>
+  <div class="landing-page">
+    <div
+      class="contact-us-reach-out-to-the-course-team-for-support-or-inquiries-professor-contact-paul-t-shapiro-pshapiro-umd-edu-ta-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu"
+    >
+      <span>
+        <span
+          class="contact-us-reach-out-to-the-course-team-for-support-or-inquiries-professor-contact-paul-t-shapiro-pshapiro-umd-edu-ta-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu-span"
+        >
+          Contact Us
+          <br /><br />
+        </span>
+        <span
+          class="contact-us-reach-out-to-the-course-team-for-support-or-inquiries-professor-contact-paul-t-shapiro-pshapiro-umd-edu-ta-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu-span2"
+        >
+          Reach out to the course team for support or inquiries.
+          <br /><br />
+          Professor Contact:
+          <br />
+          Paul T. Shapiro – pshapiro@umd.edu
+          <br /><br />
+          TA Contact:
+          <br />
+          Abhi Gupta – agupta09@umd.edu
+          <br />
+          Samiha Meah - smeah@umd.edu
+          <br />
+          Zam Mozumder - zam@umd.edu
+          <br /><br /><br />
+        </span>
+      </span>
     </div>
-  </nav>
 
-  <!-- Hero -->
-  <header class="py-5 text-center text-light" style="background:#000;">
-    <div class="container">
-      <h1 class="display-5 fw-bold">Contact</h1>
-      <p class="lead mx-auto col-lg-8">Reach out to the course team or send me a quick message.</p>
-    </div>
-  </header>
-
-  <!-- Content -->
-  <main class="py-5">
-    <div class="container">
-      <div class="row g-5">
-        <!-- Form -->
-        <div class="col-lg-6">
-          <form>
-            <div class="mb-3">
-              <label for="name" class="form-label">Name</label>
-              <input id="name" type="text" class="form-control" placeholder="Your name">
-            </div>
-            <div class="mb-3">
-              <label for="email" class="form-label">Email</label>
-              <input id="email" type="email" class="form-control" placeholder="you@example.com">
-            </div>
-            <div class="mb-3">
-              <label for="message" class="form-label">Message</label>
-              <textarea id="message" rows="4" class="form-control" placeholder="Your message"></textarea>
-            </div>
-            <button type="submit" class="btn btn-success">Send Message</button>
-          </form>
-        </div>
-
-        <!-- Info -->
-        <div class="col-lg-6">
-          <h2 class="h6 text-uppercase">Course Contacts</h2>
-          <p class="mb-1"><strong>Professor:</strong> Paul T. Shapiro — <a href="mailto:pshapiro@umd.edu">pshapiro@umd.edu</a></p>
-          <p class="mb-1"><strong>TAs:</strong> Abhi Gupta, Samiha Meah, Zam Mozumder</p>
-          <p class="text-muted mb-0">Semester: Fall 2025</p>
-        </div>
-      </div>
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer class="mt-auto py-4 bg-dark text-light">
-    <div class="container text-center small">
+    <div class="gaurav-sinha-university-of-maryland-fall-2025">
       © Gaurav Sinha | University of Maryland | Fall 2025
     </div>
-  </footer>
 
+    <!-- Header menu: same text, now real links -->
+    <div class="frame-4">
+      <div class="frame-3">
+        <div class="gaurav-sinha">Gaurav Sinha</div>
+      </div>
+      <div class="frame-2">
+        <div class="frame-1">
+          <a class="home" href="index.html">Home</a>
+        </div>
+        <a class="about" href="about.html">About</a>
+        <a class="contact" href="contact.html" aria-current="page">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
