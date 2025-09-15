@@ -1,92 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="./vars.css">
-  <link rel="stylesheet" href="css/style 3.css"/>
-  
-  
-  <style>
-   a,
-   button,
-   input,
-   select,
-   h1,
-   h2,
-   h3,
-   h4,
-   h5,
-   * {
-       box-sizing: border-box;
-       margin: 0;
-       padding: 0;
-       border: none;
-       text-decoration: none;
-       background: none;
-   
-       -webkit-font-smoothing: antialiased;
-   }
-   
-   menu, ol, ul {
-       list-style-type: none;
-       margin: 0;
-       padding: 0;
-   }
-   </style>
-  <title>Document</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact • Gaurav Sinha</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="css/style3.css">
 </head>
-<body>
-  <div class="landing-page">
-    <div class="budt-748-industry-practicum">
-      BUDT748 INDUSTRY PRACTICUM&quot;
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="index.html">Gaurav Sinha</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
     </div>
-    <div
-      class="budt-748-is-the-capstone-course-for-ms-information-system-is-majors-where-students-apply-their-knowledge-to-develop-real-world-is-solutions-for-business-clients-through-a-complete-is-development-process-students-design-and-implement-functional-prototypes-that-solve-practical-business-challenges-preparing-them-for-careers-in-technology-and-consulting"
-    >
-      BUDT748 is the capstone course for MS Information System (IS) majors,
-      <br />
-      where students apply their knowledge to develop real-world IS solutions for
-      business clients.
-      <br />
-      Through a complete IS development process, students design and implement
-      functional
-      <br />
-      prototypes that solve practical business challenges preparing them for
-      careers in technology
-      <br />
-      and consulting
+  </nav>
+
+  <!-- Hero -->
+  <header class="py-5 text-center text-light" style="background:#0b0f14;">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Contact</h1>
+      <p class="lead mx-auto col-lg-8">Reach out for project help, course inquiries, or collaboration.</p>
     </div>
-    <div class="gaurav-sinha-university-of-maryland-fall-2025">
+  </header>
+
+  <!-- Contact Form & Info -->
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" id="name" class="form-control" placeholder="Your name">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" class="form-control" placeholder="you@example.com">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" rows="4" class="form-control" placeholder="Your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-success">Send Message</button>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <h2 class="h5">Contact Info</h2>
+          <p><strong>Gaurav Sinha</strong><br>
+          <a href="mailto:gsinha@umd.edu">gsinha@umd.edu</a></p>
+
+          <h3 class="h6 text-uppercase mt-4">Course Team</h3>
+          <p><strong>Professor:</strong> Paul T. Shapiro — <a href="mailto:pshapiro@umd.edu">pshapiro@umd.edu</a></p>
+          <p><strong>TAs:</strong> Abhi Gupta, Samiha Meah, Zam Mozumder</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-auto py-4 bg-dark text-light">
+    <div class="container text-center small">
       © Gaurav Sinha | University of Maryland | Fall 2025
     </div>
-    <div
-      class="semester-details-fall-2025-professor-paul-t-shapiro-teaching-assistant-abhi-gupta-samiha-meah-zam-mozumder"
-    >
-      Semester Details - Fall 2025
-      <br />
-      <br />
-      <br />
-      Professor - Paul T Shapiro
-      <br />
-      <br />
-      <br />
-      Teaching Assistant - Abhi Gupta, Samiha Meah, Zam Mozumder
-    </div>
-    <div class="frame-5">
-      <div class="frame-3">
-        <div class="gaurav-sinha">Gaurav Sinha</div>
-      </div>
-      <div class="frame-2">
-        <div class="frame-1">
-          <div class="home">Home</div>
-        </div>
-        <div class="about">About</div>
-        <div class="contact">Contact</div>
-      </div>
-    </div>
-  </div>
-  
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
