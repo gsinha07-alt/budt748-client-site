@@ -6,78 +6,78 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Contact • Gaurav Sinha</title>
 
-  <!-- Bootstrap (safe to add; doesn't change your copy) -->
+  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <!-- Your styles (adjust path if your css lives in /css/) -->
+  <!-- Your styles -->
   <link rel="stylesheet" href="./vars.css" />
   <link rel="stylesheet" href="./style.css" />
 
-  <!-- Minimal fixes (kept tiny & non-destructive) -->
   <style>
-    /* keep your layout from Figma, but don't erase Bootstrap defaults */
-    * { box-sizing: border-box; }
-    /* make the header menu clickable and above any hero layers */
-    .frame-4 { position: relative; z-index: 1001; }
-    /* make the menu items look like your original text but be real links */
-    .frame-4 a { color: inherit; text-decoration: none; display: inline-block; }
-    /* if a big absolute element is overlapping, let clicks reach links */
-    .rectangle, .text-on-a-path { pointer-events: none; }
+    body {
+      background-color: #000; /* match home background */
+      color: #fff;
+      font-family: "Montserrat", sans-serif;
+    }
+    .content-wrapper {
+      max-width: 900px;
+      margin: 100px auto; /* center horizontally with margin */
+      padding-left: 40px; /* add left spacing */
+    }
+    .frame-4 { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      padding: 20px 60px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #000;
+      z-index: 1000;
+    }
+    .frame-4 a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+    .gaurav-sinha-university-of-maryland-fall-2025 {
+      text-align: center;
+      margin-top: 80px;
+      color: rgba(255,255,255,0.6);
+      font-size: 14px;
+    }
   </style>
 </head>
 <body>
-  <div class="landing-page">
-    <div
-      class="contact-us-reach-out-to-the-course-team-for-support-or-inquiries-professor-contact-paul-t-shapiro-pshapiro-umd-edu-ta-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu"
-    >
-      <span>
-        <span
-          class="contact-us-reach-out-to-the-course-team-for-support-or-inquiries-professor-contact-paul-t-shapiro-pshapiro-umd-edu-ta-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu-span"
-        >
-          Contact Us
-          <br /><br />
-        </span>
-        <span
-          class="contact-us-reach-out-to-the-course-team-for-support-or-inquiries-professor-contact-paul-t-shapiro-pshapiro-umd-edu-ta-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu-span2"
-        >
-          Reach out to the course team for support or inquiries.
-          <br /><br />
-          Professor Contact:
-          <br />
-          Paul T. Shapiro – pshapiro@umd.edu
-          <br /><br />
-          TA Contact:
-          <br />
-          Abhi Gupta – agupta09@umd.edu
-          <br />
-          Samiha Meah - smeah@umd.edu
-          <br />
-          Zam Mozumder - zam@umd.edu
-          <br /><br /><br />
-        </span>
-      </span>
-    </div>
-
-    <div class="gaurav-sinha-university-of-maryland-fall-2025">
-      © Gaurav Sinha | University of Maryland | Fall 2025
-    </div>
-
-    <!-- Header menu: same text, now real links -->
-    <div class="frame-4">
-      <div class="frame-3">
-        <div class="gaurav-sinha">Gaurav Sinha</div>
-      </div>
-      <div class="frame-2">
-        <div class="frame-1">
-          <a class="home" href="index.html">Home</a>
-        </div>
-        <a class="about" href="about.html">About</a>
-        <a class="contact" href="contact.html" aria-current="page">Contact</a>
-      </div>
+  <!-- Navbar -->
+  <div class="frame-4">
+    <div class="gaurav-sinha">Gaurav Sinha</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
     </div>
   </div>
 
-  <!-- Bootstrap JS -->
+  <!-- Page content -->
+  <div class="content-wrapper">
+    <h1>Contact Us</h1>
+    <p>Reach out to the course team for support or inquiries.</p>
+
+    <h3>Professor Contact:</h3>
+    <p>Paul T. Shapiro – pshapiro@umd.edu</p>
+
+    <h3>TA Contact:</h3>
+    <p>Abhi Gupta – agupta09@umd.edu<br>
+       Samiha Meah – smeah@umd.edu<br>
+       Zam Mozumder – zam@umd.edu</p>
+  </div>
+
+  <!-- Footer -->
+  <div class="gaurav-sinha-university-of-maryland-fall-2025">
+    © Gaurav Sinha | University of Maryland | Fall 2025
+  </div>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
